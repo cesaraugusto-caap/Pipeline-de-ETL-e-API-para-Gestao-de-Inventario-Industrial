@@ -1,4 +1,4 @@
-# 📦 Pipeline de ETL e API para Gestão de Inventário Industrial
+# 📦 Pipeline de ETL e API para Gestão de Inventário Industrial - Projeto DIO/TOTVS
 
 # 👋 Introdução
 
